@@ -49,3 +49,6 @@ This portfolio demonstrates my practical learning, assignment organization, and 
 **Prepared by:** Emman Mubasher  
 **Roll Number:** CYS-25  
 **UET Lahore**
+
+## Repository Maintenance
+This portfolio is maintained and updated as part of my AICT coursework.
